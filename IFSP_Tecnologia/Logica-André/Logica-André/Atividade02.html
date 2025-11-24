@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade02-senha</title>
+</head>
+<body>
+    <script type="text/javascript">
+   var senha = 1234, num = 0;
+        num = Number(prompt("num: "));
+        if (num == senha){
+            document.write("Acesso permitido ");
+        }else{
+            while ( num != senha ){
+                num = Number(prompt(("Senha incorreta, tente novamente ")));
+            }           
+        }
+        if (num == senha ){
+            document.write("Acesso permitido");
+        }
+
+        
+    </script>
+</body>
+</html>

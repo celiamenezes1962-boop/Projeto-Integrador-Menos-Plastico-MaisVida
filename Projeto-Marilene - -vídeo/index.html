@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR
+">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Hotel</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="shortcut icon" href="assets/imagens/icon.png" type="image/x-icon" />
+</head>
+
+<body>
+    <!--CABEÇALHO-->
+    <header class="header">
+        <nav>
+            <div class="navbar_container">
+                <a href="#" class="navbar_logo">
+                    <img src="assets/Imagens/logo.png" alt="logo" />
+                </a>
+                <!-- Links de navegação-->
+                <ul class="navbar-links">
+
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Sobre nós</a></li>
+                    <li><a href="#">Acomodações</a></li>
+                    <li><a href="#">Restaurante</a></li>
+                    <li><a href="#">Galeria</a></li>
+                    <li><a href="#">Contato</a></li>
+                </ul>
+                <!--Busca-->
+                <div class="search-box">
+                    <button class="search">
+                        <ion-icon name="search-circle-outline"></ion-icon>
+                    </button>
+                    <input type="text" placeholder="Pesquisar..." />
+                </div>
+                <!--Botão Mobile-->
+                <button class="navbar_toglle" aria-label="menu mobile">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </button>
+                <input type="text" placeholder="Pesquisar ..." />
+                </buttom>
+            </div>
+        </nav>
+    </header>
+    <!--HERO SECTION-->
+    <section class="hero-section">
+        <video autoplay muted loop>
+            <source src="assets/videos/videohotel.mp4" />
+        </video>
+        <div class="section_container hero_container">
+            <h1>Conforto e Elegância <br /> em cada detalhe</h1>
+            <button class="btn">Reservar</button>
+        </div>
+    </section>
+    <!--reserva-->
+    <section class="reserva">
+        <div class="reserva_container">
+            <div class="input-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+
+                <input type="text" placeholder="check-in" />
+
+
+            </div>
+
+            <div class="input-box">
+                <ion-icon name="calendar-outline"></ion-icon>
+                <input type="text" placeholder="check-out" />
+            </div>
+
+            <div class="input-box"></div>
+            <ion-icon name="person-outline"></ion-icon>
+            <select>
+
+                <option selected disabled>nº de adultos</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+        </div>
+        <button class="btn">Procurar</button>
+    </section>
+    <!--sobre nós-->
+    <section class="about-section">
+        <div class="about-container">
+            <!--coluna da esquerda-->
+            <div class="about-grid">
+                <!--coluna 1-->
+                <div class="about-colum">
+                    <div class="about-card">
+                        <img src="assets/Imagens/piscina.jpg" alt="piscina" />
+                    </div>
+                    <div class="about-card">
+                        <img src="assets/Imagens/restaurante.jpg" alt="restaurante" />
+                    </div>
+                </div>
+                <!--coluna 2-->
+                <div class="about-colum">
+                    <div class="about-card">
+                        <img src="assets/Imagens/fundo.jpg" alt="fundo">
+                    </div>
+
+                    <div class="about-card">
+                        <img src="assets/Imagens/quarto.jpg" alt="quarto">
+                    </div>
+                </div>
+            </div>
+            <!--coluna direita-->
+            <div class="about-content">
+                <p class="section-subheader">Sobre nós</p>
+                <h2 class="=section-header">Descubra o nosso paraíso</h2>
+                <p class="section-description">
+                    Lorem ipsum dolor sit, amet consectetur adipisicing elit. Non mollitia saepe alias? Nam dolore
+                    ratione labore facere. Suscipit necessitatibus esse, totam debitis fugit praesentium repudiandae
+                    enim! Repellat vitae itaque eius?
+                </p>
+                <button class="btn">Reserva</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!--Ionic-->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

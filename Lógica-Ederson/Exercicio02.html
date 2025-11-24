@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo02 Do while</title>
+</head>
+<body>
+    <!--Permita ao usuario digitar 10 valores e seja exibido o maior valor digitado-->
+    <script type="text/javascript"> 
+    var maior_valor = 0;
+    var cont = 0;
+    
+        do {
+            var valor = Number(prompt("Digite o valor:"))
+           
+           if(valor > maior_valor){
+            maior_valor = valor;
+           }
+           cont++
+
+        } while(cont < 10);
+
+        document.write("O maior valor é "+ maior_valor);
+        </script>

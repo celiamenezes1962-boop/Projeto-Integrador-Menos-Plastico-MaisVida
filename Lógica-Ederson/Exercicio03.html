@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo03 Do while</title>
+</head>
+
+<body>
+    <!--Solicite ao usuario quantos numeros ele vai digitar, leia os numeros e exiba o somatorio e a média dos valores digitados.-->
+    <script type="text/javascript">
+    var cont = 0;
+    var soma = 0;
+            var numero = Number(prompt("Quantos numeros vai digitar?"))
+
+            do{
+                var valor = Number(prompt("Digite um numero:"))
+                soma += valor;
+                cont++
+
+            }while(cont < numero)
+           
+          document.write("A soma de todos numeros è: " + soma);
+        </script>
+
+        

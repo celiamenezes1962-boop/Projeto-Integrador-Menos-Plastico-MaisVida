@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXERCÍCIOS01</title>
+</head>
+<body>
+      <!--Exibir todos os numeros pares entre um intervalo informado pelo usuario-->
+    <script type="text/javascript">
+        cont = 0;
+
+       var inicio_i = Number(prompt("Digite o primeiro numero do intervalo: "));
+       var fim_i = Number(prompt("Digite o numero final do intervalo: "));
+        
+       do {
+            if(cont % 2 === 0){
+                document.write(cont, ' ')
+            }
+            cont++;
+
+        } while(cont <= fim_i);
+
+    </script>
+</body>
+</html>

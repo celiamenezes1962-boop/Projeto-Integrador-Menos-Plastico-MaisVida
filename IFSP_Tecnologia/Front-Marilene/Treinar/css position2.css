@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+div {
+    height: 50px;
+    background-color: #ccc;
+    border: 1px solid #000;
+    padding:  10px;
+
+
+}
+.relative{
+    background-color: #321;
+    color: #fff;
+    position: relative;
+
+    .marrom{
+        top: 30px;
+        left: 30px;
+
+        .absolute{
+            background-color: brown
+            heidght; 25px
+            width: 70px;
+            posisition absolute
+            left: 20px;
+            top: 20px; 
+        }
+    .fixid{
+        background-color: #528
+        heidght; 50px
+        width: 50px;
+        posisition fixid;
+        left: 30px;
+        top: 30px;
+        
+
+        } 

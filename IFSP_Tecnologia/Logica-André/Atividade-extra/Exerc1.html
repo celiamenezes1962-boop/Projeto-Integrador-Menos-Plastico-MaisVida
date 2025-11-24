@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrdemDecrescente</title>
+</head>
+<body>
+    <script>
+        var n1, n2, n3, maior, medio, menor;
+        n1 = Number(prompt("Digite o primeiro número:"));
+        n2 = Number(prompt("Digite o segundo número:"));
+        n3 = Number(prompt("Digite o terceiro número:"));
+
+        if (n1 >= n2 && n1 >= n3) {
+            n1 = maior;
+            if(n2 >= n3) {
+                n2 = medio
+                n3 = menor
+                document.write(maior, medio, menor)
+            } else {
+                n3 = medio
+                n2 = menor
+                document.write(maior, medio, menor);
+            }
+        }
+
+        
+        if (n2 >= n1 && n2 >= n3) {
+            maior = n2;
+            if(n1 >= n3) {
+                medio = n1
+                menor = n3
+             
+                document.write(maior, medio, menor)
+            } else {
+                medio = n3
+                menor = n1
+                document.write(maior, medio, menor);
+            }
+        }
+        
+        if (n2 >= n1 && n2 >= n3) {
+            n2 = maior;
+            if(n1 >= n3) {
+            medio = n1
+            menor = n3
+                document.write(maior, medio, menor)
+            } else {
+                medio = n3
+                menor = n1
+                document.write(maior, medio, menor);
+            }
+        }
+
+    if (n2 >= n1 && n2 >= n3) {
+            n2 = maior;
+            if(n1 >= n3) {
+                n1 = medio
+                n3 = menor
+                document.write(maior, medio, menor)
+            } else {
+                medio = n3
+                menor = n1
+                document.write(maior, medio, menor);
+            }
+        }
+
+        if (n3 >= n1 && n3 >= n2) {
+            maior = n3
+            if(n1 >= n2) {
+                medio = n1
+                menor = n2
+                document.write(maior, medio, menor)
+            } else {
+                medio = n2
+                menor = n1
+                document.write(maior, medio, menor);
+            }
+        }
+
+        
+
+
+
+    </script>
+    
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-Br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Segundo Maior</title>
+    </title>
+</head>
+<body>
+    <script>
+        var n1, n2, n3, n4, aux;
+        n1 = Number(prompt("Digite o primeiro número: "));
+        n2 = Number(prompt("Digite o segundo número: "));
+        n3 = Number(prompt("Digite o terceiro número: "));
+        n4 = Number(prompt("Digite o quarto número: "));
+
+        if( n2 > n1) {
+            aux = n1;
+            n1 = n2;
+            n2 = aux;
+        }
+        if ( n3 > n1){
+            aux = n1;
+            n1 = n3;
+            n3 = aux;
+        }
+        if(n4 > n1) {
+            aux = n1;
+            n1 > n4;
+            n4 = aux;
+
+        }
+        if (n3 > n2){
+            aux = n3;
+            n3 = n2;
+            n2 = aux;
+        }
+        if (n4 > n2){
+            aux = n4;
+            n4 = n2; 
+            n2 = aux;
+        }
+        document.write("o segundo maior é :", n2);
+
+
+
+    </script>
+    
+</body>
+</html>

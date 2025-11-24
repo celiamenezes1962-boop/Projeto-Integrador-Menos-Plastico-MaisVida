@@ -1,0 +1,72 @@
+#cabecalho{
+    background: blue;
+    padding: 10px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#conteudo{
+    background-color: lawngreen;
+    height: 500px
+}
+
+#rodape {
+    background-color: blue;
+    padding: 10px;
+    text-align: center;
+}
+
+.produto{
+    width: 200px;
+    height: 200px;
+    background-color: aquamarine;
+    border: 1px solid #000;
+    margin: 10px;
+    text-align: center;
+    line-height: 200px;
+    float: left;
+    clear: ;
+    
+    
+}
+.Container{
+
+    width: 100px;
+    margin: 0 auto;
+
+}
+.header{
+    background-color: aqua;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 32px;
+    
+}
+.menu{
+    background-color: antiquewhite;
+    text-align: center;
+    height: 700px;
+    width: 30px;
+    float: left;
+    line-height: 700px;
+}
+.content{
+    background-color: azure;
+    height: 700px;
+    width: 70;
+    float:right;
+    text-align: center;
+    line-height: 700px;
+}
+
+.footer{
+    background-color: blueviolet;
+    height: 40px;
+    text-align: center;
+    font-weight: bold;
+
+}

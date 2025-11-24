@@ -1,0 +1,32 @@
+* {
+    magin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+
+
+}
+
+.blue {
+
+
+    background-color: blue;
+
+
+}
+
+.orange {
+    border: 5px solid orange;
+}
+
+
+
+
+div {
+    display: inline-block;
+}
+
+.caixa {
+    width: 150px;
+    heigth: 150px;
+}

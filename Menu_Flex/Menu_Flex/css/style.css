@@ -1,0 +1,79 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.primeiro {
+  background-image: url('../img/basquete.jpg');
+}
+
+.segundo {
+  background-image: url('../img/corrida.jpg');
+}
+
+.terceiro {
+  background-image: url('../img/fotebol.jpg');
+}
+
+.quarto {
+  background-image: url('../img/natacao.jpg');
+}
+
+.container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+}
+
+.item {
+  flex-grow: 1;
+  background-position: center;
+  background-size: cover;
+  filter: grayscale(100%);
+  position: relative;
+  list-style: none; /*retira as marcações da lista*/
+  transition: all 0.7s ease-in-out; /* início e fim lentos*/
+}
+
+.item:hover {
+  flex-grow: 10;
+  filter: grayscale(0%); /*volta a cor original*/
+}
+
+.item a {
+  width: 100%;
+  height: 100%;
+  display: flex; /*centralizar o texto*/
+  position: absolute;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.text {
+  font-size: 0; /*fica invisível quando o item estiver no estado normal*/
+  font-family: sans-serif;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #fff;
+  text-decoration: none;
+  transition: all 0.5s ease-in-out;
+}
+
+.item:hover .text {
+  /*passando o mouse em cima de algum item o text receberá as conf abaixo*/
+  font-size: 32px;
+  text-shadow: 2px 2px 12px black;
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .text {
+    font-size: 16px;
+  }
+}

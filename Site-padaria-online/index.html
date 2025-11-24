@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR
+">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site padaria online</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="shortcut icon" href="assets/imagens/icon.png" type="image/x-icon">
+</head>
+
+<body>
+    <!--CABEÇALHO-->
+    <header class="header">
+        <nav>
+            <div class="navbar_container">
+                <a href="#" class="navbar_logo">
+                    <img src="assets/Imagens/log2pad.png" width="120" height="115"  alt="logo">
+
+                </a>
+                <!-- Links de navegação-->
+                <ul class="navbar-links">
+
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Sobre nós</a></li>
+                    <li><a href="#">Pães</a></li>
+                    <li><a href="#">Bolos</a></li>
+                    <li><a href="#">Biscoitos</a></li>
+                    <li><a href="#">Salgados</a></li>
+                </ul>
+                <!--Busca-->
+                <div class="Search-box">
+                    <button class="Search">
+                        <ion-icon name="search-circle-outline"></ion-icon><ion-icon name="calendar-outline"></ion-icon>
+                    </button>
+                    <input type="text" placeholder="Pesquisar...">
+                </div>
+                <!--Botão Mobile-->
+                <button class="navbar_toglle" aria-label="menu mobile">
+                    
+                </button>
+            </div>
+        </nav>
+    </header>
+    <!--HERO SECTION-->
+    <section class="hero-section">
+        <video autoplay muted loop>
+            <source src="assets/videos/padaria.mp4">
+        </video>
+        <div class="section_container hero_container">
+            <h1>"Pão Quentinho <br>direto para sua casa"</h1>
+            <button class="btn">Comprar</button>
+        </div>
+    </section>
+    <!--reserva-->
+    <section class="Reserva">
+    <div class="reserva_container">
+        <div class="input-box">
+            <ion-icon name="calendar-outline"></ion-icon>
+            
+            <input type="text" placeholder="check-in"/>
+
+           
+            </div>
+
+        <div class="input-box"></div>
+            <ion-icon name="calendar-outline"></ion-icon>
+            <input type="text" placeholder="check-out"/>
+           
+            
+            <div class="input-box"></div>
+            <ion-icon name="person-outline"></ion-icon>
+            <select>
+               
+                <option selected disabled>nº de adultos</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+            </select>
+            </div>
+            <button class="btn">Procurar</button>
+        </div>
+    
+    <!--Ionic-->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

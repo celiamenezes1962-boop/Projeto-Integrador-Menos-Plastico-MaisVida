@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exerc3</title>
+</head>
+<body>
+    <script type="text/javascript">
+        var dado1, dado2, dado3, soma, num;
+       
+        dado1 = Math.trunc(Math.random() * (7-1)+ 1); 
+        dado2 = Math.trunc(Math.random() * (7-1)+ 1);
+        dado3 = Math.trunc(Math.random() * (7-1)+ 1);
+        soma = dado1 + dado2 + dado3;
+        num = Number(prompt(" Digite um número de 1 a 6:"));
+        if(num == soma){
+            document.write("Parabéns você acertou");
+        }else{
+            document.write("Você errou");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo04 Do while</title>
+</head>
+<body>
+    <!--Exiba a média aritmetica de todos os valores digitados pelo usuario-->
+    <script type="text/javascript">  
+    var soma = 0;
+    var contador = 0;
+    var numero;
+    
+            do{
+                var numero = Number(prompt("Digite um numero? (0 para encerrar)"));
+                if (numero !== 0) {
+                    soma += numero;
+                    contador++;
+                }
+            } while(numero !== 0);
+            if (contador > 0){
+                var media = soma / contador;
+            } 
+          document.write("Somatorio: ", soma);
+          document.write("Média Aritmetica:", media);
+        }else {
+            document.write("Nenhum numero foi digitado")
+        }
+        </script>
